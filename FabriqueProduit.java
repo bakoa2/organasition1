@@ -20,6 +20,10 @@ public class FabriqueProduit {
             case TYPE_C:
                 produit = new ProduitC();
                 break;
+            case TYPE_D:
+                produit = new ProduitD();
+                break;
+            
 
             default:
                 throw new IllegalArgumentException("Type de produit inconnu : " + typeString);
